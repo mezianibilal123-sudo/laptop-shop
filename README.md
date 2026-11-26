@@ -22,3 +22,20 @@ E-commerce website for selling laptops, built with PHP (OOP) and MySQL.
 | Database | MySQL |
 | Front-end | HTML, CSS |
 | Local server | XAMPP |
+
+## How to run
+
+1. Install [XAMPP](https://www.apachefriends.org) and start **Apache** and **MySQL**.
+2. Clone the project into the `htdocs` folder:
+
+```
+git clone https://github.com/mezianibilal123-sudo/laptop-shop.git
+```
+
+3. Open `http://localhost/phpmyadmin` and create a database named `shop_db`.
+4. Select the database, click **Import**, and choose the file `database.sql`.
+5. Open the site in your browser:
+
+```
+http://localhost/laptop-shop
+```
