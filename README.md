@@ -6,7 +6,6 @@ E-commerce website for selling laptops, built with PHP (OOP) and MySQL.
 
 **User**
 - Sign up and log in
-- Browse products and add them to the cart
 - Place orders (saved in the database)
 - Profile page with avatar
 
