@@ -1,0 +1,87 @@
+/* Container د الـ Checkout Form */
+.checkout-container {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    direction: rtl; /* اتجاه الكتابة من اليمين إلى اليسار */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.checkout-container h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 22px;
+    border-bottom: 2px solid #eef2f5;
+    padding-bottom: 12px;
+}
+
+/* تنظيم العناصر */
+.checkout-container .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.checkout-container .form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 8px;
+}
+
+/* Inputs, Select, Textarea */
+.checkout-container input[type="text"],
+.checkout-container input[type="tel"],
+.checkout-container select,
+.checkout-container textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #f8fafc;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* Focus Effect (عند الضغط على الحقل) */
+.checkout-container input:focus,
+.checkout-container select:focus,
+.checkout-container textarea:focus {
+    border-color: #3182ce;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.15);
+}
+
+.checkout-container textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Submit Button */
+.checkout-container .submit-order-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #27ae60;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    margin-top: 10px;
+}
+
+.checkout-container .submit-order-btn:hover {
+    background-color: #219150;
+}
+
+.checkout-container .submit-order-btn:active {
+    transform: scale(0.99);
+}

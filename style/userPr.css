@@ -1,0 +1,198 @@
+/* إعادة ضبط الهوامش وأحجام العناصر لجميع العناصر في الصفحة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* تنسيق خلفية وجسم الصفحة بالكامل */
+body {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* بطاقة البروفايل الرئيسية التي تحتوي على النموذج */
+.profile-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* 1. قسم الحاوية الخاصة بالصورة الشخصية */
+.avatar-container {
+    position: relative; /* تحديد الموضع كنقطة مرجعية لزر الكاميرا المطلق */
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 15px auto;
+    background-color: #e2e8f0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* أيقونة المستخدم الافتراضية داخل الحاوية */
+.avatar-container i.fa-user {
+    font-size: 55px;
+    color: #94a3b8;
+}
+
+/* تنسيق الصورة عند رفعها ورؤيتها */
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* زر الكاميرا المخصص لرفع الصورة */
+.upload-btn {
+    position: absolute; /* وضع الزر في مكان محدد بدقة فوق الصورة */
+    bottom: 2px;
+    right: 2px;
+    background-color: #2563eb;
+    color: #ffffff;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.2s ease;
+}
+
+/* تغيير لون زر الكاميرا عند وضع المؤشر عليه */
+.upload-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* حجم أيقونة الكاميرا نفسها */
+.upload-btn i {
+    font-size: 14px;
+}
+
+/* 2. اسم المستخدم والرتبة */
+.user-name {
+    text-align: center;
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+.user-role {
+    text-align: center;
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* 3. مجموعة حقول الإدخال */
+.info-group {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.input-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-item label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+/* غلاف الحقل لتسهيل وضع الأيقونة بداخله */
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* الأيقونة الموجودة داخل مربع الإدخال */
+.input-wrapper i {
+    position: absolute;
+    left: 12px;
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* مربع النص/الإدخال نفسه */
+.input-wrapper input {
+    width: 100%;
+    padding: 10px 12px 10px 38px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #334155;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+/* تغيير لون حد الحقل عند التركيز أو الكتابة بداخلها */
+.input-wrapper input:focus {
+    border-color: #2563eb;
+}
+
+/* 4. قسم الأزرار السفلي */
+.buttons-container {
+    padding-top: 10px; 
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+/* التنسيق المشترك لجميع الأزرار */
+.btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: opacity 0.2s ease;
+    text-decoration: none;
+}
+
+/* تأثير تحريك المؤشر فوق أي زر */
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* زر التحديث Update */
+.btn-update {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* زر الحذف Delete */
+.btn-delete {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+/* زر تسجيل الخروج Logout */
+.btn-logout {
+    background-color: #f1f5f9;
+    color: #475569;
+}
