@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Nov 26, 2026 at 08:24 PM
+-- Generation Time: Nov 27, 2026 at 09:41 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -121,7 +121,22 @@ CREATE TABLE `products` (
 
 INSERT INTO `products` (`id`, `brand`, `category_id`, `name`, `price`, `quantity`, `created_at`) VALUES
 (28, 'lenove', 1, 'lenovo slim 7i ', 1500.00, 10, '2026-08-18 18:11:35'),
-(29, 'hp', 1, 'hp dertsca', 1222.00, 25, '2026-08-18 18:17:54');
+(29, 'hp', 1, 'hp dertsca', 1222.00, 25, '2026-08-18 18:17:54'),
+(51, 'HP Pavilion 15', 1, 'Core i5, 8GB RAM, 512GB SSD', 6500.00, 15, '2026-11-27 08:36:10'),
+(52, 'Lenovo IdeaPad 3', 1, 'Ryzen 5, 8GB RAM, 256GB SSD', 5200.00, 20, '2026-11-27 08:36:10'),
+(53, 'Dell Inspiron 15', 1, 'Core i7, 16GB RAM, 512GB SSD', 6900.00, 10, '2026-11-27 08:36:10'),
+(54, 'ASUS VivoBook 15', 1, 'Core i5, 8GB RAM, 512GB SSD', 5800.00, 12, '2026-11-27 08:36:10'),
+(55, 'Acer Aspire 5', 1, 'Core i5, 16GB RAM, 512GB SSD', 5400.00, 18, '2026-11-27 08:36:10'),
+(56, 'Samsung Galaxy A54', 2, '128GB, 6.4 inch AMOLED', 3600.00, 30, '2026-11-27 08:36:10'),
+(57, 'iPhone 13', 2, '128GB, A15 Bionic', 6200.00, 8, '2026-11-27 08:36:10'),
+(58, 'Xiaomi Redmi Note 12', 2, '128GB, 6.67 inch AMOLED', 2300.00, 40, '2026-11-27 08:36:10'),
+(59, 'Oppo Reno 8', 2, '256GB, 50MP camera', 3100.00, 22, '2026-11-27 08:36:10'),
+(60, 'Realme 11', 2, '128GB, 5000mAh battery', 2000.00, 35, '2026-11-27 08:36:10'),
+(61, 'Logitech Wireless Mouse', 3, 'Wireless, 2.4GHz USB receiver', 150.00, 60, '2026-11-27 08:36:10'),
+(62, 'Mechanical Keyboard', 3, 'RGB backlight, blue switches', 350.00, 25, '2026-11-27 08:36:10'),
+(63, 'USB-C Charger 65W', 3, 'Fast charging for laptops and phones', 220.00, 50, '2026-11-27 08:36:10'),
+(64, 'Laptop Backpack', 3, 'Water-resistant, fits 15.6 inch', 280.00, 45, '2026-11-27 08:36:10'),
+(65, 'Bluetooth Headphones', 3, 'Wireless, 20h battery life', 400.00, 28, '2026-11-27 08:36:10');
 
 -- --------------------------------------------------------
 
@@ -148,7 +163,7 @@ INSERT INTO `users_info` (`id`, `full_name`, `email`, `password`, `role`, `profi
 (9, 'bilal', 'bilalgood124@gmail.com', '$2y$10$rhk/cpW/TIP5KzlScICi/OY0Xuc/k1WwGg7PCczE.OwES4TKrc3vq', 'user', 'avatar_9_1790294468.png'),
 (11, '', 'marwan@gmail.com', '$2y$10$Ab0X3W1Ts9SC2GO57zgs1uhepn5zbw6AS1ILKBXil/7.JjYYBnAx.', 'user', 'avatar_11_1790296388.png'),
 (12, 'ana', 'ana@gmail.com', '$2y$10$X9feQcY6mA13dS9yfQionelCW5H1cvLeZDReumiEfzuPZ9HCEvIcS', 'user', ''),
-(16, 'krimo', 'karimo@gmail.com', '$2y$10$cspieWWsrTqizrTmcxrmfuCb5.HddPk5pjKooNmrYxiKDBWNjo/nG', 'user', '');
+(16, 'krimo', 'karimo@gmail.com', '$2y$10$cspieWWsrTqizrTmcxrmfuCb5.HddPk5pjKooNmrYxiKDBWNjo/nG', 'user', 'avatar_16_1795768678.png');
 
 --
 -- Indexes for dumped tables
@@ -215,7 +230,7 @@ ALTER TABLE `order_items`
 -- AUTO_INCREMENT for table `products`
 --
 ALTER TABLE `products`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=35;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=66;
 
 --
 -- AUTO_INCREMENT for table `users_info`

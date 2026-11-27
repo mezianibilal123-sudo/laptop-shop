@@ -38,4 +38,13 @@ git clone https://github.com/mezianibilal123-sudo/laptop-shop.git
 
 ```
 http://localhost/laptop-shop
-```
+
+## Screenshots
+
+| Login | User Dashboard | User Profile |
+|---|---|---|
+| ![Login](screenshots/login.png) | ![User Dashboard](screenshots/user-dashboard.png) | ![User Profile](screenshots/user-profile.png) |
+
+| Admin Dashboard | Admin Stats |
+|---|---|
+| ![Admin Dashboard](screenshots/admin-dashboard.png) | ![Admin Stats](screenshots/admin-dashboard-pro.png) |
